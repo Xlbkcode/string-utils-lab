@@ -17,3 +17,5 @@ print(is_palindrome("РџСЂРёРІС–С‚"))                       # False
 ```bash
 python string_utils.py
 ```
+
+Тимчасова примітка для демонстрації git revert.
